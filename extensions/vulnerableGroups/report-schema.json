@@ -1,0 +1,29 @@
+{
+  "properties": {
+    "harm": {
+      "properties": {
+        "vulnerableGroups": {
+          "title": "Groups in vulnerable situations",
+          "description": "Groups the harm particularly affected.",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "codelist": "vulnerableGroup.csv",
+            "openCodelist": false,
+            "enum": [
+              "indigenousPeoples",
+              "olderPeople",
+              "peopleWithDisabilities",
+              "womenAndGirls",
+              "lgbtiq",
+              "migrants",
+              "peopleInPoverty",
+              "students"
+            ]
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}

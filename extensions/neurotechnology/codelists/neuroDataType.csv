@@ -1,0 +1,5 @@
+Code,Title,Description
+brainActivity,Brain activity,"Raw or processed neural signals, such as EEG."
+mentalStateInferences,Mental state inferences,"Emotions, attention, tiredness or mental state inferred from data."
+otherBiometrics,Other biometrics,"Other body data such as heart rate, gaze or voice."
+unknown,Unknown,

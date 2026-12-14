@@ -1,0 +1,5 @@
+Code,Title,Description
+clear,Clear consent,"The person was told what data was collected and gave permission, and it was understandable."
+unclear,Unclear consent,"Permission was asked, but the explanation was hard to understand."
+none,No consent,The person was not asked for permission.
+unknown,Unknown,

@@ -1,0 +1,19 @@
+{
+  "name": {
+    "en": "Groups in vulnerable situations",
+    "es": "Grupos en situación de vulnerabilidad"
+  },
+  "description": {
+    "en": "Records whether the harm particularly affected groups in vulnerable situations, to see whether harms fall more heavily on some groups.",
+    "es": "Registra si el daño afectó en particular a grupos en situación de vulnerabilidad, para ver si los daños caen más sobre algunos grupos."
+  },
+  "compatibility": [
+    "0.1.0"
+  ],
+  "codelists": [
+    "vulnerableGroup.csv"
+  ],
+  "schemas": [
+    "report-schema.json"
+  ]
+}

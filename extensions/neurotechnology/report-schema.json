@@ -1,0 +1,95 @@
+{
+  "properties": {
+    "technology": {
+      "properties": {
+        "types": {
+          "items": {
+            "enum": [
+              "chatbot",
+              "generativeMedia",
+              "biometric",
+              "automatedDecision",
+              "recommender",
+              "surveillance",
+              "other",
+              "unknown",
+              "neurotechnology"
+            ]
+          }
+        },
+        "neurotechnology": {
+          "title": "Neurotechnology",
+          "description": "Details when the technology measures or interprets brain activity, emotions or attention.",
+          "type": "object",
+          "properties": {
+            "deviceType": {
+              "title": "Device type",
+              "description": "The kind of device or app.",
+              "type": "string",
+              "codelist": "neuroDeviceType.csv",
+              "openCodelist": false,
+              "enum": [
+                "wearable",
+                "implant",
+                "medicalDevice",
+                "app",
+                "other",
+                "unknown"
+              ]
+            },
+            "dataCollected": {
+              "title": "Data collected",
+              "description": "The data the reporter believes the device collected.",
+              "type": "array",
+              "items": {
+                "type": "string",
+                "codelist": "neuroDataType.csv",
+                "openCodelist": false,
+                "enum": [
+                  "brainActivity",
+                  "mentalStateInferences",
+                  "otherBiometrics",
+                  "unknown"
+                ]
+              },
+              "uniqueItems": true,
+              "minItems": 1
+            },
+            "consent": {
+              "title": "Consent",
+              "description": "Whether the person was told what data was collected and asked for permission.",
+              "type": "string",
+              "codelist": "consent.csv",
+              "openCodelist": false,
+              "enum": [
+                "clear",
+                "unclear",
+                "none",
+                "unknown"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "harm": {
+      "properties": {
+        "types": {
+          "items": {
+            "enum": [
+              "physical",
+              "psychological",
+              "reputational",
+              "economic",
+              "environmental",
+              "publicInterest",
+              "humanRights",
+              "other",
+              "mentalPrivacy"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

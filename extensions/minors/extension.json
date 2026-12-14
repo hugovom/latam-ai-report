@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Minors",
+    "es": "Menores de edad"
+  },
+  "description": {
+    "en": "Records whether the reporter is under 18 and forbids contact details in that case.",
+    "es": "Registra si quien reporta es menor de 18 años y, en ese caso, no permite datos de contacto."
+  },
+  "compatibility": [
+    "0.1.0"
+  ],
+  "codelists": [],
+  "schemas": [
+    "report-schema.json"
+  ]
+}

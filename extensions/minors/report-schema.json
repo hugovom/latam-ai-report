@@ -1,0 +1,30 @@
+{
+  "properties": {
+    "reporter": {
+      "properties": {
+        "isMinor": {
+          "title": "Reporter is a minor",
+          "description": "True when the reporter is under 18. No age or date of birth is collected.",
+          "type": "boolean"
+        }
+      },
+      "if": {
+        "properties": {
+          "isMinor": {
+            "const": true
+          }
+        },
+        "required": [
+          "isMinor"
+        ]
+      },
+      "then": {
+        "not": {
+          "required": [
+            "contact"
+          ]
+        }
+      }
+    }
+  }
+}

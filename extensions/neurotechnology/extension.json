@@ -1,0 +1,23 @@
+{
+  "name": {
+    "en": "Neurotechnology",
+    "es": "Neurotecnología"
+  },
+  "description": {
+    "en": "Adds neurotechnology as a technology type, mental privacy as a harm type, and details on the device, the data it collected and consent. Neither the OECD framework nor the AI Incident Database covers these.",
+    "es": "Agrega la neurotecnología como tipo de tecnología, la privacidad mental como tipo de daño y datos sobre el dispositivo, los datos que recolectó y el consentimiento. Ni el marco de la OCDE ni la AI Incident Database los cubren."
+  },
+  "compatibility": [
+    "0.1.0"
+  ],
+  "codelists": [
+    "+harmType.csv",
+    "+technologyType.csv",
+    "consent.csv",
+    "neuroDataType.csv",
+    "neuroDeviceType.csv"
+  ],
+  "schemas": [
+    "report-schema.json"
+  ]
+}
