@@ -1,0 +1,58 @@
+codelist,code,oecd_value
+reporterRole.csv,affectedPerson,Affected person
+reporterRole.csv,closePerson,Relative or close person of an affected person
+reporterRole.csv,witness,Witness
+reporterRole.csv,educator,Educator
+reporterRole.csv,journalist,Journalist
+reporterRole.csv,civilSociety,Civil society organisation
+reporterRole.csv,researcher,Researcher
+reporterRole.csv,other,Other
+yesNoUnknown.csv,yes,Yes
+yesNoUnknown.csv,no,No
+yesNoUnknown.csv,unknown,Unknown
+technologyType.csv,chatbot,Interaction support/chatbots
+technologyType.csv,generativeMedia,Content generation
+technologyType.csv,biometric,Recognition/object detection
+technologyType.csv,automatedDecision,Forecasting/prediction
+technologyType.csv,recommender,Organisation/recommenders
+technologyType.csv,surveillance,Event/anomaly detection
+technologyType.csv,neurotechnology,Other
+technologyType.csv,other,Other
+technologyType.csv,unknown,Other
+aiRole.csv,directCause,Direct cause
+aiRole.csv,contributingFactor,Contributing factor
+aiRole.csv,failureToAct,Failure to act
+aiRole.csv,intentionalMisuse,Overreliance and intentional misuse
+aiRole.csv,overreliance,Overreliance and intentional misuse
+aiRole.csv,humanError,Human error
+aiRole.csv,legalNonCompliance,Failure to comply with legal frameworks
+aiRole.csv,unknown,Other
+harmType.csv,physical,Physical
+harmType.csv,psychological,Psychological
+harmType.csv,reputational,Reputational
+harmType.csv,economic,Economic/Property
+harmType.csv,environmental,Environmental
+harmType.csv,publicInterest,Public interest/Critical infrastructure
+harmType.csv,humanRights,Human or fundamental rights
+harmType.csv,mentalPrivacy,Human or fundamental rights
+harmType.csv,other,Other
+stakeholder.csv,consumers,Consumers
+stakeholder.csv,children,Children
+stakeholder.csv,workers,Workers
+stakeholder.csv,tradeUnions,Trade unions
+stakeholder.csv,business,Business
+stakeholder.csv,government,Government
+stakeholder.csv,civilSociety,Civil society
+stakeholder.csv,generalPublic,General public
+stakeholder.csv,other,Other
+affectedCount.csv,one,1
+affectedCount.csv,upTo10,2-10
+affectedCount.csv,upTo100,11-100
+affectedCount.csv,over100,More than 100
+affectedCount.csv,unknown,Unknown
+reportedTo.csv,company,Reported to the company
+reportedTo.csv,authority,Reported to an authority
+reportedTo.csv,schoolOrEmployer,Reported to school or employer
+reportedTo.csv,media,Reported to media
+reportedTo.csv,organization,Reported to an organisation
+reportedTo.csv,noOne,None yet

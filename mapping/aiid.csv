@@ -1,0 +1,10 @@
+aiid_field,path,note
+title,incident.title,
+description,incident.description,
+incident_date,incident.firstOccurrenceDate,
+url,evidence.links,First link; the AIID requires a public report URL
+deployers,technology.deployer,
+developers,technology.developer,
+harmed_parties,harm.affectedPeopleDescription,
+implicated_systems,technology.systemName,
+submitters,reporter.contact.organization,Anonymous when empty

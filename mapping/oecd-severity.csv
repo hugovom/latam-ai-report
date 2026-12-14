@@ -1,0 +1,6 @@
+occurrence,severity,oecd_value
+occurred,serious,Serious AI incident
+occurred,*,AI incident
+potential,serious,Serious AI hazard
+potential,*,AI hazard
+unknown,*,Other (unknown)

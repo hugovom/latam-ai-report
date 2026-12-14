@@ -1,0 +1,36 @@
+criterion,criterion_name,mandatory,path,oecd_field,note
+1,Title,true,incident.title,,
+2,Description,true,incident.description,,
+3,How the AI system relates to the incident,true,technology.roleInHarm,,
+4,Submitter information,true,reporter.role,relation_to_incident,
+4,Submitter information,true,reporter.contact.email,email,
+4,Submitter information,true,reporter.contact.organization,affiliation,
+5,Date of first known occurrence,false,incident.firstOccurrenceDate,,
+6,Country(ies),false,incident.country,,
+6,Country(ies),false,incident.subnationalArea,subnational,
+7,Supporting material(s),true,evidence.links,links,
+7,Supporting material(s),true,evidence.description,description,
+8,AI system name and version,false,technology.systemName,,
+9,Developer/deployer organisation(s),false,technology.developer,developer,
+9,Developer/deployer organisation(s),false,technology.deployer,deployer,
+10,Severity,true,harm.occurrence,,Derived from harm.occurrence and harm.severity; see oecd-severity.csv
+10,Severity,true,harm.severity,,Derived; see oecd-severity.csv
+11,Harm type,true,harm.types,,
+12,Quantification of harm,false,harm.affectedPeopleCount,,
+13,Unintended or wrongful use,false,,,Not collected from reporters: completed by whoever analyses the report
+14,Affected stakeholders,false,harm.affectedStakeholders,,
+15,Human rights impacts,false,,,Not collected from reporters: completed by whoever analyses the report
+16,AI Principles,false,,,Not collected from reporters: completed by whoever analyses the report
+17,Industry,false,,,Not collected from reporters: completed by whoever analyses the report
+18,Business function,false,,,Not collected from reporters: completed by whoever analyses the report
+19,Critical infrastructure,false,,,Not collected from reporters: completed by whoever analyses the report
+20,Breadth of deployment,false,,,Not collected from reporters: completed by whoever analyses the report
+21,Training data,false,,,Not collected from reporters: completed by whoever analyses the report
+22,AI model,false,,,Not collected from reporters: completed by whoever analyses the report
+23,Usage rights,false,,,Not collected from reporters: completed by whoever analyses the report
+24,Interaction of multiple AI systems,false,,,Not collected from reporters: completed by whoever analyses the report
+25,Task,false,technology.types,,"Approximate: the OECD task list describes what the system does, not the product category"
+26,Level of autonomy,false,,,Not collected from reporters: completed by whoever analyses the report
+27,Actions taken,false,evidence.reportedTo,,
+28,Steps to reproduce,false,,,Not collected from reporters: completed by whoever analyses the report
+29,Additional information,false,incident.ongoing,ongoing,
