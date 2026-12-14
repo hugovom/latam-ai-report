@@ -1,0 +1,9 @@
+Code,Title,Description
+affectedPerson,Affected person,The harm happened to the person reporting.
+closePerson,Close person,A relative or friend of an affected person.
+witness,Witness,Someone who saw the incident or learned about it first-hand.
+educator,Educator,Someone who works at a school or with children and adolescents.
+journalist,Journalist,A journalist or media worker.
+civilSociety,Civil society organization,Someone reporting on behalf of a civil society organization.
+researcher,Researcher,Someone who researches the topic.
+other,Other,Any other relationship to the incident.

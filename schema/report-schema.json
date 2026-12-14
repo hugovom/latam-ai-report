@@ -1,0 +1,402 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://blog.hugoosorio.com/latam-ai-report/schema/report-schema.json",
+  "title": "AI and neurotechnology incident report (Latin America)",
+  "description": "A report of harm, or potential harm, caused by an AI system or neurotechnology, written by an affected person or someone close to the incident. Fields map to the OECD common reporting framework for AI incidents (2025) and to the AI Incident Database; see mapping/.",
+  "version": "0.1.0",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "date",
+    "reporter",
+    "incident",
+    "technology",
+    "harm"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "title": "Schema version",
+      "description": "The version of this schema the report follows.",
+      "type": "string",
+      "const": "0.1.0"
+    },
+    "extensions": {
+      "title": "Extensions",
+      "description": "The extensions this report uses, by name.",
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "date": {
+      "title": "Report date",
+      "description": "The date the report was written. Only the date is kept, not the time.",
+      "type": "string",
+      "format": "date"
+    },
+    "language": {
+      "title": "Language",
+      "description": "The language of the free-text fields, as a BCP 47 tag.",
+      "type": "string",
+      "default": "es"
+    },
+    "prototype": {
+      "title": "Prototype",
+      "description": "True when the report was produced by a prototype and contains test data.",
+      "type": "boolean"
+    },
+    "reporter": {
+      "title": "Reporter",
+      "description": "Who is reporting. No names are collected.",
+      "type": "object",
+      "required": [
+        "role"
+      ],
+      "properties": {
+        "role": {
+          "title": "Role",
+          "description": "The reporter's relationship to the incident.",
+          "type": "string",
+          "codelist": "reporterRole.csv",
+          "openCodelist": false,
+          "enum": [
+            "affectedPerson",
+            "closePerson",
+            "witness",
+            "educator",
+            "journalist",
+            "civilSociety",
+            "researcher",
+            "other"
+          ]
+        },
+        "anonymous": {
+          "title": "Anonymous",
+          "description": "Whether the reporter chose not to leave contact details.",
+          "type": "boolean",
+          "default": true
+        },
+        "contact": {
+          "title": "Contact",
+          "description": "Optional contact details, only when the reporter is not anonymous.",
+          "type": "object",
+          "properties": {
+            "email": {
+              "title": "Email",
+              "description": "An email address the reporter chose to share.",
+              "type": "string",
+              "maxLength": 120,
+              "format": "email"
+            },
+            "organization": {
+              "title": "Organization",
+              "description": "The organization the reporter represents, if any.",
+              "type": "string",
+              "maxLength": 120
+            }
+          }
+        }
+      }
+    },
+    "incident": {
+      "title": "Incident",
+      "description": "What happened.",
+      "type": "object",
+      "required": [
+        "title",
+        "description",
+        "country"
+      ],
+      "properties": {
+        "title": {
+          "title": "Title",
+          "description": "A one-line summary of what happened.",
+          "type": "string",
+          "maxLength": 120
+        },
+        "description": {
+          "title": "Description",
+          "description": "What the technology did, who it affected and with what consequences. Must not contain names, addresses or ID numbers.",
+          "type": "string",
+          "maxLength": 2000
+        },
+        "firstOccurrenceDate": {
+          "title": "Date of first occurrence",
+          "description": "When the incident first happened, exact or approximate.",
+          "type": "string",
+          "format": "date"
+        },
+        "country": {
+          "title": "Country",
+          "description": "The country where the incident happened. Required, so that regional cases are never recorded without a country.",
+          "type": "string",
+          "codelist": "country.csv",
+          "openCodelist": false,
+          "enum": [
+            "AR",
+            "BO",
+            "BR",
+            "CL",
+            "CO",
+            "CR",
+            "CU",
+            "EC",
+            "SV",
+            "GT",
+            "HT",
+            "HN",
+            "JM",
+            "MX",
+            "NI",
+            "PA",
+            "PY",
+            "PE",
+            "PR",
+            "DO",
+            "TT",
+            "UY",
+            "VE",
+            "multiple",
+            "other"
+          ]
+        },
+        "subnationalArea": {
+          "title": "City or region",
+          "description": "The city or region, never an address.",
+          "type": "string",
+          "maxLength": 80
+        },
+        "ongoing": {
+          "title": "Ongoing",
+          "description": "Whether the incident is still happening.",
+          "type": "string",
+          "codelist": "yesNoUnknown.csv",
+          "openCodelist": false,
+          "enum": [
+            "yes",
+            "no",
+            "unknown"
+          ]
+        }
+      }
+    },
+    "technology": {
+      "title": "Technology",
+      "description": "The technology involved.",
+      "type": "object",
+      "required": [
+        "types",
+        "roleInHarm"
+      ],
+      "properties": {
+        "types": {
+          "title": "Technology types",
+          "description": "The kinds of technology involved.",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "codelist": "technologyType.csv",
+            "openCodelist": false,
+            "enum": [
+              "chatbot",
+              "generativeMedia",
+              "biometric",
+              "automatedDecision",
+              "recommender",
+              "surveillance",
+              "other",
+              "unknown"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "systemName": {
+          "title": "System name",
+          "description": "The name of the app, system or product, if known.",
+          "type": "string",
+          "maxLength": 120
+        },
+        "developer": {
+          "title": "Developer",
+          "description": "The company or organization that built the system, if known.",
+          "type": "string",
+          "maxLength": 120
+        },
+        "deployer": {
+          "title": "Deployer",
+          "description": "Who was using the system when the incident happened, for example a school or a government office. No personal names.",
+          "type": "string",
+          "maxLength": 120
+        },
+        "roleInHarm": {
+          "title": "Role in the harm",
+          "description": "How the technology relates to the harm.",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "codelist": "aiRole.csv",
+            "openCodelist": false,
+            "enum": [
+              "directCause",
+              "contributingFactor",
+              "failureToAct",
+              "intentionalMisuse",
+              "overreliance",
+              "humanError",
+              "legalNonCompliance",
+              "unknown"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "harm": {
+      "title": "Harm",
+      "description": "The harm caused or that could have been caused.",
+      "type": "object",
+      "required": [
+        "occurrence",
+        "types"
+      ],
+      "properties": {
+        "occurrence": {
+          "title": "Occurrence",
+          "description": "Whether harm already happened (incident) or could have happened (hazard).",
+          "type": "string",
+          "codelist": "harmOccurrence.csv",
+          "openCodelist": false,
+          "enum": [
+            "occurred",
+            "potential",
+            "unknown"
+          ]
+        },
+        "severity": {
+          "title": "Severity",
+          "description": "How serious the harm was, or could have been, in the reporter's view.",
+          "type": "string",
+          "codelist": "severity.csv",
+          "openCodelist": false,
+          "enum": [
+            "minor",
+            "moderate",
+            "serious",
+            "unknown"
+          ]
+        },
+        "types": {
+          "title": "Harm types",
+          "description": "The kinds of harm.",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "codelist": "harmType.csv",
+            "openCodelist": false,
+            "enum": [
+              "physical",
+              "psychological",
+              "reputational",
+              "economic",
+              "environmental",
+              "publicInterest",
+              "humanRights",
+              "other"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "affectedStakeholders": {
+          "title": "Affected stakeholders",
+          "description": "The groups that were affected.",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "codelist": "stakeholder.csv",
+            "openCodelist": false,
+            "enum": [
+              "consumers",
+              "children",
+              "workers",
+              "tradeUnions",
+              "business",
+              "government",
+              "civilSociety",
+              "generalPublic",
+              "other"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "affectedPeopleDescription": {
+          "title": "Affected people",
+          "description": "A description of the affected people without names, for example 7th-grade students at a school.",
+          "type": "string",
+          "maxLength": 200
+        },
+        "affectedPeopleCount": {
+          "title": "Number of affected people",
+          "description": "Approximately how many people were affected.",
+          "type": "string",
+          "codelist": "affectedCount.csv",
+          "openCodelist": false,
+          "enum": [
+            "one",
+            "upTo10",
+            "upTo100",
+            "over100",
+            "unknown"
+          ]
+        }
+      }
+    },
+    "evidence": {
+      "title": "Evidence",
+      "description": "Public material about the incident. No files are collected.",
+      "type": "object",
+      "properties": {
+        "links": {
+          "title": "Links",
+          "description": "Public links about the incident: news stories, statements or posts.",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          },
+          "uniqueItems": true
+        },
+        "description": {
+          "title": "Other evidence",
+          "description": "A description of other evidence that exists, without attaching it.",
+          "type": "string",
+          "maxLength": 600
+        },
+        "reportedTo": {
+          "title": "Reported to",
+          "description": "Who the incident has already been reported to.",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "codelist": "reportedTo.csv",
+            "openCodelist": false,
+            "enum": [
+              "company",
+              "authority",
+              "schoolOrEmployer",
+              "media",
+              "organization",
+              "noOne"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    }
+  }
+}

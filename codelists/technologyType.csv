@@ -1,0 +1,9 @@
+Code,Title,Description
+chatbot,Chatbot or conversational assistant,A system that converses with people in natural language.
+generativeMedia,AI-generated media,"Images, audio or video created with AI, including deepfakes and cloned voices."
+biometric,Biometric recognition,"Facial, voice or other body-data recognition."
+automatedDecision,Automated decision-making,"A system that decides on or scores people: credit, jobs, grants, benefits, grades."
+recommender,Recommender system,"Recommendations or feeds on social media, video or shopping platforms."
+surveillance,Surveillance or behaviour detection,Cameras or systems that monitor people and detect behaviour.
+other,Other,
+unknown,Unknown,The reporter does not know which technology was involved.

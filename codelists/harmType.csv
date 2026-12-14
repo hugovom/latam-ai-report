@@ -1,0 +1,9 @@
+Code,Title,Description
+physical,Physical,Injury or harm to health.
+psychological,Psychological,Psychological or emotional harm.
+reputational,Reputational,Harm to reputation or image.
+economic,Economic or property,Economic loss or damage to property.
+environmental,Environmental,
+publicInterest,Public interest or critical infrastructure,Harm to public services or critical infrastructure.
+humanRights,Human or fundamental rights,"Harm to rights such as privacy, non-discrimination, free expression or due process."
+other,Other,

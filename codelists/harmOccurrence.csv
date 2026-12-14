@@ -1,0 +1,4 @@
+Code,Title,Description
+occurred,Occurred,Harm has already happened (an AI incident).
+potential,Potential,Harm could plausibly have happened (an AI hazard).
+unknown,Unknown,

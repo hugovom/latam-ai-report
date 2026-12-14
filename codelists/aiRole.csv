@@ -1,0 +1,9 @@
+Code,Title,Description
+directCause,Direct cause,The AI system caused the harm directly.
+contributingFactor,Contributing factor,The AI system contributed to the harm along with other factors.
+failureToAct,Failure to act,The AI system should have detected or prevented something and did not.
+intentionalMisuse,Intentional misuse,Someone used the AI system on purpose to cause harm.
+overreliance,Overreliance,People relied on the AI system too much.
+humanError,Human error,The person operating the AI system made a mistake.
+legalNonCompliance,Legal non-compliance,The AI system was used without complying with laws or rules.
+unknown,Unknown,
