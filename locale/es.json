@@ -1,0 +1,410 @@
+{
+  "ui": {
+    "titulo_pagina": "Reporta un daño causado por IA o neurotecnología",
+    "marca": "Reporte de incidentes de IA · América Latina",
+    "vista_form": "Formulario",
+    "vista_esquema": "Esquema de datos",
+    "idioma": "English",
+    "banner": "Prototipo. Nada de lo que escribas sale de tu navegador. Usa datos de prueba.",
+    "inicio_titulo": "Reporta un daño causado por inteligencia artificial o neurotecnología",
+    "inicio_intro": "Este formulario te ayuda a documentar lo que pasó, paso a paso, con las mismas categorías que usan el Monitor de Incidentes de IA de la OCDE y la AI Incident Database. Muy pocos casos de América Latina llegan hoy a esos registros.",
+    "inicio_priv_titulo": "Cómo cuida tus datos",
+    "inicio_priv": [
+      "No hay servidor: lo que escribes se queda en esta pestaña.",
+      "No se guarda nada. Si cierras o recargas la página, se borra.",
+      "No pedimos nombre. Reportar de forma anónima es la opción por defecto.",
+      "Si tienes menos de 18 años, no pedimos ningún dato de contacto.",
+      "Antes de exportar, la página busca correos, teléfonos y números de identificación para que los quites."
+    ],
+    "emergencia": "Si tú o alguien está en peligro ahora, llama al número de emergencias de tu país.",
+    "empezar": "Empezar",
+    "ejemplo": "Ver un ejemplo ficticio",
+    "siguiente": "Siguiente",
+    "atras": "Atrás",
+    "obligatorio": "Obligatoria",
+    "opcional": "Opcional",
+    "falta": "Falta responder esta pregunta.",
+    "email_invalido": "Revisa el correo: parece incompleto.",
+    "url_invalida": "Revisa los enlaces: deben empezar con https:// o http://",
+    "agregar_url": "Agregar otro enlace",
+    "quitar": "Quitar",
+    "paso_de": "Paso {n} de {t}",
+    "caracteres": "caracteres",
+    "revision_titulo": "Revisa antes de exportar",
+    "faltantes": "Faltan respuestas obligatorias",
+    "ir": "Ir a responder",
+    "pii_titulo": "Posibles datos personales",
+    "pii_intro": "Encontramos datos que podrían identificar a alguien. Quítalos antes de compartir el reporte.",
+    "pii_quitar": "Quitar",
+    "pii_ok": "No encontramos correos, teléfonos, usuarios de redes ni números de identificación en tus textos.",
+    "pii_recordatorio": "La revisión automática no detecta nombres. Revisa tú que no haya nombres de personas, direcciones ni datos que permitan identificar a alguien.",
+    "pii_en": "en",
+    "pii_removido": "[dato removido]",
+    "resumen": "Tu reporte",
+    "sin_respuesta": "Sin respuesta",
+    "editar": "Editar",
+    "exportar": "Exportar",
+    "tab_nativo": "Reporte",
+    "tab_ocde": "Vista OCDE",
+    "tab_aiid": "Vista AIID",
+    "desc_nativo": "Tu reporte completo, en el formato de este proyecto. Se puede validar contra schema/report-schema.json.",
+    "desc_ocde": "Los mismos datos ordenados según los 29 criterios del marco común de reporte de incidentes de IA de la OCDE (2025). Al final dice qué criterios obligatorios faltan.",
+    "desc_aiid": "Los mismos datos con los campos que usa la AI Incident Database. La AIID necesita un enlace público al caso; sin enlace, no se puede enviar ahí.",
+    "descargar": "Descargar .json",
+    "copiar": "Copiar",
+    "copiado": "Copiado.",
+    "descarga_nota": "Si la descarga no empieza, usa Copiar.",
+    "pii_aviso_export": "Todavía hay posibles datos personales en el reporte.",
+    "no_envia": "Este prototipo no envía tu reporte a ningún lado. La versión completa enviará los reportes cifrados, con moderación humana antes de que lleguen a los registros públicos.",
+    "borrar": "Borrar todo",
+    "borrar_confirmar": "Se borrará todo lo que escribiste. Toca otra vez para confirmar.",
+    "error_carga": "No se pudieron cargar los archivos del formulario. Abre la página con un servidor local (python3 -m http.server).",
+    "esquema_titulo": "Cómo se conecta este formulario con los registros internacionales",
+    "esquema_intro": "El reporte sigue un JSON Schema con codelists, extensiones y tablas de correspondencia, al estilo del Estándar de Datos de Contrataciones Abiertas (OCDS). Cada pregunta del formulario es un campo del esquema; las tablas de correspondencia lo conectan con el marco común de reporte de incidentes de IA de la OCDE (2025) y con la AI Incident Database. Lo que esos marcos no cubren va en extensiones: neurotecnología, reportantes menores de edad y grupos en situación de vulnerabilidad.",
+    "esquema_cobertura": "El formulario cubre {n} de los 29 criterios de la OCDE, incluidos {m} de los 7 obligatorios. Los demás son técnicos (datos de entrenamiento, modelo, nivel de autonomía, sector) y los completa el equipo que analiza el reporte, no la persona afectada.",
+    "col_paso": "Paso",
+    "col_pregunta": "Pregunta",
+    "col_ocde": "OCDE",
+    "col_aiid": "AIID",
+    "col_n": "#",
+    "col_criterio": "Criterio OCDE",
+    "col_cubierto": "Lo responde",
+    "obligatorio_ocde": "obligatorio",
+    "aproximado": "aproximado",
+    "derivado": "se calcula de las respuestas",
+    "analista": "Quien analiza el reporte",
+    "extension": "Extensión regional",
+    "preguntas_titulo": "Preguntas del formulario",
+    "criterios_titulo": "Los 29 criterios de la OCDE",
+    "ver_esquema": "Ver esquema.json",
+    "pie": "Prototipo de Hugo Osorio. Código MIT. Esquema basado en el marco común de reporte de incidentes de IA de la OCDE (2025, CC BY 4.0) y en los campos de la AI Incident Database.",
+    "col_campo": "Campo del esquema",
+    "col_ext": "Extensiones",
+    "base": "Base",
+    "archivos_titulo": "Archivos",
+    "archivos": [
+      [
+        "schema/report-schema.json",
+        "Esquema base (JSON Schema 2020-12)"
+      ],
+      [
+        "codelists/",
+        "Codelists en CSV: Code, Title, Description"
+      ],
+      [
+        "extensions/",
+        "Extensiones: neurotecnología, menores, grupos en situación de vulnerabilidad"
+      ],
+      [
+        "mapping/oecd.csv",
+        "Correspondencia con los 29 criterios de la OCDE"
+      ],
+      [
+        "mapping/oecd-codes.csv",
+        "Correspondencia de códigos con los valores de la OCDE"
+      ],
+      [
+        "mapping/aiid.csv",
+        "Correspondencia con los campos de la AIID"
+      ],
+      [
+        "form/form.json",
+        "Pasos y orden de las preguntas"
+      ],
+      [
+        "example/report.json",
+        "Reporte de ejemplo ficticio y válido"
+      ]
+    ]
+  },
+  "steps": {
+    "start": "Inicio",
+    "reporter": "Quién reporta",
+    "incident": "Qué pasó",
+    "technology": "Tecnología",
+    "harm": "Daño",
+    "evidence": "Evidencia",
+    "review": "Revisión"
+  },
+  "personalData": {
+    "email": "correo",
+    "telefono": "teléfono",
+    "rut": "RUT",
+    "curp": "CURP",
+    "cpf": "CPF",
+    "usuario": "usuario de redes"
+  },
+  "fields": {
+    "reporter.role": {
+      "label": "¿Cuál es tu relación con lo que pasó?"
+    },
+    "reporter.isMinor": {
+      "label": "¿Tienes menos de 18 años?",
+      "ayuda": "Lo preguntamos para cuidarte: si eres menor de edad, no te pediremos ningún dato de contacto.",
+      "options": {
+        "true": "Sí",
+        "false": "No"
+      }
+    },
+    "reporter.anonymous": {
+      "label": "¿Quieres reportar de forma anónima?",
+      "ayuda": "Recomendado. Si dejas un contacto, quien reciba el reporte podría escribirte para saber más.",
+      "options": {
+        "true": "Sí, anónimo",
+        "false": "No, quiero dejar un contacto"
+      }
+    },
+    "reporter.contact.email": {
+      "label": "Correo de contacto",
+      "ayuda": "Usa uno que no te ponga en riesgo."
+    },
+    "reporter.contact.organization": {
+      "label": "Organización",
+      "ayuda": "Solo si reportas en nombre de una organización."
+    },
+    "incident.title": {
+      "label": "Ponle un título corto",
+      "ayuda": "Qué pasó, en una línea. Por ejemplo: «App escolar comparte datos de estudiantes sin permiso»."
+    },
+    "incident.description": {
+      "label": "Cuenta qué pasó",
+      "ayuda": "Qué hizo la tecnología, a quién afectó y qué consecuencias tuvo. No escribas nombres, direcciones, teléfonos ni números de identificación."
+    },
+    "incident.firstOccurrenceDate": {
+      "label": "¿Cuándo pasó por primera vez?",
+      "ayuda": "Si no sabes el día exacto, elige una fecha aproximada."
+    },
+    "incident.country": {
+      "label": "¿En qué país pasó?",
+      "ayuda": "Es obligatoria porque en los registros internacionales hay casos de la región sin país asignado, y esos casos no aparecen cuando se filtra por país."
+    },
+    "incident.subnationalArea": {
+      "label": "Ciudad o región",
+      "ayuda": "Solo la ciudad o la región, nunca una dirección."
+    },
+    "incident.ongoing": {
+      "label": "¿Sigue pasando?"
+    },
+    "technology.types": {
+      "label": "¿Qué tipo de tecnología estuvo involucrada?",
+      "ayuda": "Puedes marcar varias. Si no sabes, marca «No sé»."
+    },
+    "technology.neurotechnology.deviceType": {
+      "label": "¿Qué tipo de dispositivo o app?"
+    },
+    "technology.neurotechnology.dataCollected": {
+      "label": "¿Qué datos crees que recolectaba?",
+      "ayuda": "Puedes marcar varias."
+    },
+    "technology.neurotechnology.consent": {
+      "label": "¿Te explicaron qué datos tomaba y te pidieron permiso?"
+    },
+    "technology.systemName": {
+      "label": "Nombre de la app, el sistema o el producto",
+      "ayuda": "Si lo sabes."
+    },
+    "technology.developer": {
+      "label": "¿Qué empresa u organización lo creó?",
+      "ayuda": "Si lo sabes."
+    },
+    "technology.deployer": {
+      "label": "¿Quién lo estaba usando cuando pasó?",
+      "ayuda": "Por ejemplo: una escuela, una empresa, una oficina de gobierno. Sin nombres de personas."
+    },
+    "technology.roleInHarm": {
+      "label": "¿Qué papel tuvo la tecnología en el daño?",
+      "ayuda": "Puedes marcar varias."
+    },
+    "harm.occurrence": {
+      "label": "¿Ya causó un daño?"
+    },
+    "harm.severity": {
+      "label": "¿Qué tan grave fue, o pudo ser?"
+    },
+    "harm.types": {
+      "label": "¿Qué tipo de daño?",
+      "ayuda": "Puedes marcar varios."
+    },
+    "harm.affectedStakeholders": {
+      "label": "¿Quiénes resultaron afectados?",
+      "ayuda": "Puedes marcar varios."
+    },
+    "harm.vulnerableGroups": {
+      "label": "¿Afectó en particular a alguno de estos grupos?",
+      "ayuda": "Ayuda a ver si los daños caen más sobre algunos grupos."
+    },
+    "harm.affectedPeopleDescription": {
+      "label": "Describe a las personas afectadas, sin nombres",
+      "ayuda": "Por ejemplo: «estudiantes de 7° básico de un colegio» o «personas que postularon a un subsidio»."
+    },
+    "harm.affectedPeopleCount": {
+      "label": "¿Cuántas personas fueron afectadas, más o menos?"
+    },
+    "evidence.links": {
+      "label": "Enlaces públicos sobre el caso",
+      "ayuda": "Notas de prensa, comunicados o publicaciones. Este prototipo no recibe fotos, capturas ni documentos."
+    },
+    "evidence.description": {
+      "label": "¿Qué otra evidencia existe?",
+      "ayuda": "Descríbela sin adjuntarla, por ejemplo «correos de la escuela» o «capturas de la app». Guárdala en un lugar seguro."
+    },
+    "evidence.reportedTo": {
+      "label": "¿Ya se lo contaste a alguien?",
+      "ayuda": "Puedes marcar varias."
+    }
+  },
+  "notes": {
+    "minorNotice": {
+      "label": "Gracias por contarlo",
+      "ayuda": "No te vamos a pedir nombre, correo ni teléfono. Si puedes, llena esto junto con una persona adulta de confianza. Si alguien te está amenazando o pidiendo fotos, no respondas, guarda lo que te mandó y cuéntaselo a una persona adulta."
+    },
+    "neuroNotice": {
+      "label": "Neurotecnología: tres preguntas más",
+      "ayuda": "Estos casos casi no aparecen en los registros internacionales. Cada detalle ayuda a entenderlos."
+    }
+  },
+  "codes": {
+    "reporterRole": {
+      "affectedPerson": "Me pasó a mí",
+      "closePerson": "Le pasó a alguien cercano (familia, amistades)",
+      "witness": "Lo vi o lo supe de primera mano",
+      "educator": "Trabajo en una escuela o con niñas, niños y adolescentes",
+      "journalist": "Soy periodista",
+      "civilSociety": "Trabajo en una organización de la sociedad civil",
+      "researcher": "Investigo el tema",
+      "other": "Otra"
+    },
+    "yesNoUnknown": {
+      "yes": "Sí",
+      "no": "No",
+      "unknown": "No sé"
+    },
+    "technologyType": {
+      "chatbot": "Un chatbot o asistente que conversa",
+      "generativeMedia": "Imágenes, audio o video creados con IA (deepfakes, voces clonadas)",
+      "biometric": "Reconocimiento facial, de voz u otro dato del cuerpo",
+      "automatedDecision": "Un sistema que decide o califica a personas (crédito, empleo, becas, beneficios, notas)",
+      "recommender": "Recomendaciones o feeds de redes sociales, videos o compras",
+      "surveillance": "Cámaras o sistemas que vigilan y detectan comportamientos",
+      "neurotechnology": "Un dispositivo o app que mide o interpreta la actividad del cerebro, las emociones o la atención",
+      "other": "Otra",
+      "unknown": "No sé"
+    },
+    "neuroDeviceType": {
+      "wearable": "Diadema, casco o audífonos con sensores (escuela, trabajo o uso personal)",
+      "implant": "Implante cerebral",
+      "medicalDevice": "Dispositivo médico",
+      "app": "App que dice medir emociones, atención o estado mental",
+      "other": "Otro",
+      "unknown": "No sé"
+    },
+    "neuroDataType": {
+      "brainActivity": "Actividad del cerebro (por ejemplo, señales EEG)",
+      "mentalStateInferences": "Emociones, atención, cansancio o estado mental",
+      "otherBiometrics": "Otros datos del cuerpo (ritmo cardíaco, mirada, voz)",
+      "unknown": "No sé"
+    },
+    "consent": {
+      "clear": "Sí, de forma clara",
+      "unclear": "Sí, pero no se entendía",
+      "none": "No",
+      "unknown": "No sé"
+    },
+    "aiRole": {
+      "directCause": "Causó el daño directamente",
+      "contributingFactor": "Contribuyó, junto con otras cosas",
+      "failureToAct": "Debía detectar o evitar algo y no lo hizo",
+      "intentionalMisuse": "Alguien la usó a propósito para hacer daño",
+      "overreliance": "Las personas confiaron demasiado en ella",
+      "humanError": "Hubo un error de quien la usaba",
+      "legalNonCompliance": "Se usó sin cumplir la ley o las reglas",
+      "unknown": "No sé"
+    },
+    "harmOccurrence": {
+      "occurred": "Sí, ya hubo daño",
+      "potential": "No, pero pudo causarlo",
+      "unknown": "No sé"
+    },
+    "severity": {
+      "minor": "Leve",
+      "moderate": "Moderado",
+      "serious": "Grave",
+      "unknown": "No sé"
+    },
+    "harmType": {
+      "physical": "Físico (lesiones, salud)",
+      "psychological": "Psicológico o emocional",
+      "reputational": "A la reputación o la imagen",
+      "economic": "Económico o a bienes",
+      "environmental": "Ambiental",
+      "publicInterest": "A servicios públicos o infraestructura",
+      "humanRights": "A derechos (privacidad, no discriminación, libertad de expresión, debido proceso)",
+      "mentalPrivacy": "A la privacidad mental: uso de datos del cerebro o de inferencias sobre lo que piensas o sientes",
+      "other": "Otro"
+    },
+    "stakeholder": {
+      "consumers": "Personas usuarias o consumidoras",
+      "children": "Niñas, niños o adolescentes",
+      "workers": "Personas trabajadoras",
+      "tradeUnions": "Sindicatos",
+      "business": "Empresas",
+      "government": "Gobierno",
+      "civilSociety": "Organizaciones de la sociedad civil",
+      "generalPublic": "Público en general",
+      "other": "Otros"
+    },
+    "vulnerableGroup": {
+      "indigenousPeoples": "Pueblos indígenas",
+      "olderPeople": "Personas mayores",
+      "peopleWithDisabilities": "Personas con discapacidad",
+      "womenAndGirls": "Mujeres y niñas",
+      "lgbtiq": "Personas LGBTIQ+",
+      "migrants": "Personas migrantes",
+      "peopleInPoverty": "Personas en situación de pobreza",
+      "students": "Estudiantes"
+    },
+    "affectedCount": {
+      "one": "Una",
+      "upTo10": "De 2 a 10",
+      "upTo100": "De 11 a 100",
+      "over100": "Más de 100",
+      "unknown": "No sé"
+    },
+    "reportedTo": {
+      "company": "A la empresa",
+      "authority": "A una autoridad",
+      "schoolOrEmployer": "A la escuela o el trabajo",
+      "media": "A un medio",
+      "organization": "A una organización",
+      "noOne": "A nadie todavía"
+    },
+    "country": {
+      "AR": "Argentina",
+      "BO": "Bolivia",
+      "BR": "Brasil",
+      "CL": "Chile",
+      "CO": "Colombia",
+      "CR": "Costa Rica",
+      "CU": "Cuba",
+      "EC": "Ecuador",
+      "SV": "El Salvador",
+      "GT": "Guatemala",
+      "HT": "Haití",
+      "HN": "Honduras",
+      "JM": "Jamaica",
+      "MX": "México",
+      "NI": "Nicaragua",
+      "PA": "Panamá",
+      "PY": "Paraguay",
+      "PE": "Perú",
+      "PR": "Puerto Rico",
+      "DO": "República Dominicana",
+      "TT": "Trinidad y Tobago",
+      "UY": "Uruguay",
+      "VE": "Venezuela",
+      "multiple": "Varios países de la región",
+      "other": "Otro país"
+    }
+  },
+  "chooseCountry": "Elige un país"
+}

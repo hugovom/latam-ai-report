@@ -1,0 +1,181 @@
+{
+  "extensions": [
+    "minors",
+    "neurotechnology",
+    "vulnerableGroups"
+  ],
+  "checkPersonalData": [
+    "incident.title",
+    "incident.description",
+    "incident.subnationalArea",
+    "technology.deployer",
+    "harm.affectedPeopleDescription",
+    "evidence.description"
+  ],
+  "steps": [
+    {
+      "id": "reporter",
+      "items": [
+        {
+          "path": "reporter.role"
+        },
+        {
+          "path": "reporter.isMinor",
+          "required": true
+        },
+        {
+          "note": "minorNotice",
+          "showIf": {
+            "path": "reporter.isMinor",
+            "equals": true
+          }
+        },
+        {
+          "path": "reporter.anonymous",
+          "required": true,
+          "showIf": {
+            "path": "reporter.isMinor",
+            "equals": false
+          }
+        },
+        {
+          "path": "reporter.contact.email",
+          "showIf": [
+            {
+              "path": "reporter.isMinor",
+              "equals": false
+            },
+            {
+              "path": "reporter.anonymous",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "path": "reporter.contact.organization",
+          "showIf": [
+            {
+              "path": "reporter.isMinor",
+              "equals": false
+            },
+            {
+              "path": "reporter.anonymous",
+              "equals": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "items": [
+        {
+          "path": "incident.title"
+        },
+        {
+          "path": "incident.description"
+        },
+        {
+          "path": "incident.firstOccurrenceDate"
+        },
+        {
+          "path": "incident.country"
+        },
+        {
+          "path": "incident.subnationalArea"
+        },
+        {
+          "path": "incident.ongoing"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "items": [
+        {
+          "path": "technology.types"
+        },
+        {
+          "note": "neuroNotice",
+          "showIf": {
+            "path": "technology.types",
+            "contains": "neurotechnology"
+          }
+        },
+        {
+          "path": "technology.neurotechnology.deviceType",
+          "showIf": {
+            "path": "technology.types",
+            "contains": "neurotechnology"
+          }
+        },
+        {
+          "path": "technology.neurotechnology.dataCollected",
+          "showIf": {
+            "path": "technology.types",
+            "contains": "neurotechnology"
+          }
+        },
+        {
+          "path": "technology.neurotechnology.consent",
+          "showIf": {
+            "path": "technology.types",
+            "contains": "neurotechnology"
+          }
+        },
+        {
+          "path": "technology.systemName"
+        },
+        {
+          "path": "technology.developer"
+        },
+        {
+          "path": "technology.deployer"
+        },
+        {
+          "path": "technology.roleInHarm"
+        }
+      ]
+    },
+    {
+      "id": "harm",
+      "items": [
+        {
+          "path": "harm.occurrence"
+        },
+        {
+          "path": "harm.severity"
+        },
+        {
+          "path": "harm.types"
+        },
+        {
+          "path": "harm.affectedStakeholders"
+        },
+        {
+          "path": "harm.vulnerableGroups"
+        },
+        {
+          "path": "harm.affectedPeopleDescription"
+        },
+        {
+          "path": "harm.affectedPeopleCount"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "items": [
+        {
+          "path": "evidence.links"
+        },
+        {
+          "path": "evidence.description"
+        },
+        {
+          "path": "evidence.reportedTo"
+        }
+      ]
+    }
+  ]
+}
