@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "0.1.0",
+  "extensions": [
+    "minors",
+    "neurotechnology",
+    "vulnerableGroups"
+  ],
+  "date": "2026-12-14",
+  "language": "es",
+  "prototype": true,
+  "reporter": {
+    "role": "educator",
+    "isMinor": false,
+    "anonymous": true
+  },
+  "incident": {
+    "title": "EJEMPLO FICTICIO: colegio usa diademas que miden la atención sin permiso de las familias",
+    "description": "EJEMPLO FICTICIO, solo para probar el formulario. Un colegio usó diademas con sensores EEG para medir la atención de estudiantes de 12 a 14 años durante las clases. Los puntajes se mostraban en una pantalla frente al curso y se enviaban a una plataforma externa. Las familias no firmaron ningún consentimiento. Más información con apoderado.ejemplo@correo.cl o con el sostenedor, RUT 12.345.678-5.",
+    "firstOccurrenceDate": "2026-09-15",
+    "country": "CL",
+    "subnationalArea": "Región Metropolitana",
+    "ongoing": "yes"
+  },
+  "technology": {
+    "types": [
+      "neurotechnology"
+    ],
+    "neurotechnology": {
+      "deviceType": "wearable",
+      "dataCollected": [
+        "brainActivity",
+        "mentalStateInferences"
+      ],
+      "consent": "none"
+    },
+    "systemName": "Producto ficticio",
+    "developer": "Empresa ficticia",
+    "deployer": "Un colegio particular subvencionado",
+    "roleInHarm": [
+      "directCause",
+      "legalNonCompliance"
+    ]
+  },
+  "harm": {
+    "occurrence": "occurred",
+    "severity": "moderate",
+    "types": [
+      "psychological",
+      "mentalPrivacy"
+    ],
+    "affectedStakeholders": [
+      "children"
+    ],
+    "vulnerableGroups": [
+      "students"
+    ],
+    "affectedPeopleDescription": "Estudiantes de 7° y 8° básico",
+    "affectedPeopleCount": "upTo100"
+  },
+  "evidence": {
+    "links": [
+      "https://example.org/nota-ficticia"
+    ],
+    "description": "Comunicado del colegio a las familias y capturas de la plataforma, sin nombres.",
+    "reportedTo": [
+      "schoolOrEmployer"
+    ]
+  }
+}
